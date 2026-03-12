@@ -1,0 +1,6 @@
+{
+  "email_auto_reply": true,
+  "max_auto_payment": 50,
+  "require_payment_approval": true,
+  "social_auto_post": true
+}
